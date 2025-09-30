@@ -1,0 +1,15 @@
+body{
+    background-color: aqua;
+        height: 100vh;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.spread{
+transition: all 0.3s linear;
+}
+
+.spread:hover{
+    transform: translateY(-10px) scale(1.5) rotate(-10deg);
+}
