@@ -2,8 +2,8 @@ let cl = console.log;
 
 const spread = document.getElementById('spread')
 
-cl(spread)
-let result = [...spread.innerHTML]
+let arr = [...spread.innerHTML]
+cl(arr)
+let result = arr.map(f=>`<span>${f}</span>`)
 cl(result)
-let result1 = result.map(f=>`<span>${f}</span>`)
-cl(result1)
+spread.innerHTML = result.join('')
